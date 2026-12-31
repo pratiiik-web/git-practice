@@ -1,4 +1,4 @@
-Welcome to my data engineering repository.
+Welcome to my Git and data engineering learning repository.
 Learning Git step by step.
 Practicing Git commands.
 Learning Git through practical exercises.
