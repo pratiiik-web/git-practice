@@ -1,4 +1,4 @@
-My Git Practice Repository
+Welcome to my data engineering repository.
 Learning Git step by step.
 Practicing Git commands.
 Learning Git through practical exercises.
